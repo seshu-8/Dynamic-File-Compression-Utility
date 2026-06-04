@@ -248,7 +248,7 @@ At every step we greedily merge the two nodes with the lowest frequency. This lo
 
 ## Author
 
-**Your Name** — [GitHub](https://github.com/YOUR_USERNAME) | [LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
+**K.V. SESHU BABU** — [GitHub](https://github.com/seshu-8) | [LinkedIn](https://www.linkedin.com/in/seshu-babu-konijeti-74968b2b9?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 *DSA Course Project — Built with Python, implemented from scratch without compression libraries.*
 
